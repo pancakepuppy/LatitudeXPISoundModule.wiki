@@ -1,4 +1,5 @@
 ES1887S Pin				Destination
+
 97 (A0)					JAUDIO.40
 98 (A1)					JAUDIO.42
 99 (A2)					JAUDIO.44
